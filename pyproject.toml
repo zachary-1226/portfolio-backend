@@ -1,0 +1,22 @@
+[project]
+name = "portfolio-backend"
+version = "1.0.0"
+authors = [
+    { name = "Zachary" },
+]
+description = "Zachary's personal portfolio system"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "Django>=3.1.5",
+]
+
+[tool.poetry]
+name = "portfolio-backend"
+version = "1.0.0"
+description = "Zachary's personal portfolio system"
+authors = ["Zachary"]
+license = "Private"
+
+[tool.poetry.scripts]
+start = "python portfolio_backend.py runserver"
